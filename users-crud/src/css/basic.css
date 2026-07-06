@@ -1,0 +1,116 @@
+@import './variables.css';
+
+body {
+    background-color: var(--code-bg);
+    color: var(--text-h)
+}
+
+main {
+    width: clamp(400px, 80dvw, 700px);
+    margin: 20px auto;
+    padding: 20px;
+}
+
+form {
+    margin: 10px auto;
+    width: 90%;
+    padding: 20px;
+    display: flex;
+    gap: 20px;
+
+    & input,
+    button {
+        width: 40%;
+        height: 4dvh;
+        padding: 3px 8px;
+        font-size: 1.2rem;
+        border-radius: 8px;
+        border: 2px solid var(--text);
+        outline: 1px solid var(--text);
+    }
+
+    & button {
+        width: 20%;
+        height: 5dvh;
+
+        &:hover {
+            cursor: pointer;
+        }
+    }
+}
+
+table {
+    margin: 10px auto;
+    width: 100%;
+
+}
+
+table,
+thead,
+tbody,
+tr,
+th,
+td {
+    border-bottom: 2px solid var(--text);
+    border-collapse: collapse;
+    height: 4dvh;
+    padding: 5px 8px;
+    color: var(--text-h);
+    font-size: 1.2rem;
+}
+
+
+.td-buttons {
+    display: flex;
+    justify-content: space-around;
+
+    & button {
+        width: 40%;
+        border: none;
+        border-radius: 5px;
+        font-weight: 900;
+
+        &:hover {
+            cursor: pointer;
+            opacity: 90%;
+        }
+
+    }
+}
+
+.edit {
+    background-color: var(--accent);
+}
+
+.delete,
+button[type='submit'] {
+    background-color: var(--accent-bg);
+    color: var(--text-h);
+}
+
+.dialog {
+    position: fixed;
+    margin: 20dvh auto;
+    width: 30%;
+    background-color: var(--text);
+    border: 2px solid var(--text-h);
+    border-radius: 10px;
+    box-shadow: var(--shadow);
+
+    & .close {
+        position: absolute;
+        top: 0;
+        background-color: var(--accent);
+        width: 30px;
+        height: 30px;
+        display: grid;
+        place-content: center;
+        right: 0;
+        border: none;
+        border-left: 2px solid var(--text-h);
+        border-bottom: 2px solid var(--text-h);
+        cursor: pointer;
+
+
+    }
+}

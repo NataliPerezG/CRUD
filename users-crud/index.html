@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script defer type="module" src="./src/main.js"></script>
+  <title>Crud de Usuarios</title>
+</head>
+
+<body>
+  <main>
+
+    <dialog class="dialog">
+      <button class="close">X</button>
+      <p>Rellena los campos primero</p>
+    </dialog>
+
+    <form>
+      <input type="text" placeholder="nombre" autofocus>
+      <input type="email" placeholder="email">
+      <button type="submit">Cargar</button>
+    </form>
+
+
+
+    <table>
+      <thead>
+        <tr>
+          <th>Nombre</th>
+          <th>Correo</th>
+          <th>Acciones</th>
+        </tr>
+      </thead>
+      <tbody>
+        <template id="template-row">
+          <tr>
+            <td class="td-name">Carlos</td>
+            <td class="td-email">Tulio</td>
+            <td class="td-buttons">
+              <button class="edit">Editar</button>
+              <button class="delete">Eliminar</button>
+            </td>
+          </tr>
+        </template>
+      </tbody>
+    </table>
+  </main>
+</body>
+
+</html>
